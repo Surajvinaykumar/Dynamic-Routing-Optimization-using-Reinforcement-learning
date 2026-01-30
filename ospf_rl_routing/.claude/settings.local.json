@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python auto_fix_dqn.py:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

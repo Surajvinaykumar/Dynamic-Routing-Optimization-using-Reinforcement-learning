@@ -1,0 +1,12 @@
+{
+  "num_flows_tested": 1000,
+  "successful_deliveries": 4,
+  "success_rate": 0.4,
+  "avg_rl_latency_ms": 35.89169645309448,
+  "avg_ospf_latency_ms": 35.89169645309448,
+  "latency_reduction_percent": 0.0,
+  "throughput_improvement_percent": 5.946398927923749,
+  "min_improvement": 0.0,
+  "max_improvement": 0.0,
+  "std_improvement": 0.0
+}
